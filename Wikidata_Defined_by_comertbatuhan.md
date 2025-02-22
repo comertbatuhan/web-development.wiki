@@ -1,0 +1,2 @@
+# Definition
+Wikidata is a collection of "facts" where related facts are linked to each other. This way, it represents a lot of information in a highly organized matter. For instance, wikipedia uses wikidata for the information shared. Wikidata is maintained by a large volunteer global community.
