@@ -1,4 +1,4 @@
-# SWE573 Project: FOMO (Fear of Missing Out)
+# SWE573 Project: DMO (Do not Miss Out)
 This repository is created for SWE573 Project! \
 **Goal** of this project is creating a discussion forum about incidents where users will be able to both contribute and learn. 
 
