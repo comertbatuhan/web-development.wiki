@@ -7,4 +7,5 @@ This repository is created for SWE573 Project! \
 * What is Wikidata? [Wikidata_Definition](Wikidata_Defined_by_comertbatuhan)
 
 ### Use Case Scenarios
+* 2 use cases are defined: [Use_Cases](use_cases)
 
