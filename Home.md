@@ -9,3 +9,5 @@ This repository is created for SWE573 Project! \
 ### Use Case Scenarios
 * 2 use cases are defined: [Use_Cases](use_cases)
 
+### Story Boards
+* Check out the mockups! [Mockups](mockups)
