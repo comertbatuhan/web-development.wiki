@@ -9,11 +9,11 @@ This repository is created for SWE573 Project! \
 ### Elicitation Questions
 * [Elicitation_Questions](Elicitation_Questions) 
 
+### Requirements
+* [Requirements_Specification](Requirements_Specification)
+
 ### Use Case Scenarios
 * [Use_Cases](use_cases)
 
 ### Story Boards
 * [Mockups](mockups)
-
-### Requirements
-* [Requirements_Specification](Requirements_Specification)
