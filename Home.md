@@ -6,8 +6,14 @@ This repository is created for SWE573 Project! \
 * Check the example usage of SparQL: [Wikidata_Examples](Wiki_Examples_Page)
 * What is Wikidata? [Wikidata_Definition](Wikidata_Defined_by_comertbatuhan)
 
+### Elicitation Questions
+* [Elicitation_Questions](Elicitation_Questions) 
+
 ### Use Case Scenarios
-* 2 use cases are defined: [Use_Cases](use_cases)
+* [Use_Cases](use_cases)
 
 ### Story Boards
-* Check out the mockups! [Mockups](mockups)
+* [Mockups](mockups)
+
+### Requirements
+* [Requirements_Specification](Requirements_Specification)
