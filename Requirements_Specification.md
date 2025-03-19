@@ -4,13 +4,15 @@ What the system should do.
 ## User Management
 - Users should be able to sign up, log in, and log out.
 - Users should be able to update their profile information.
-- Users should be able to delete their account (soft delete).
+- Users should be able to delete their account.
 ## Node Management
 - Users should be able to create nodes by entering a name (e.g., "Chicago").
 - When creating a node, the system should retrieve attributes from Wikidata.
 - If no data is found in Wikidata, the user should manually enter attributes.
+- If data is found in Wikidata, the user still should be able to manually enter attributes.
 - Users should be able to edit node attributes.
 - Users should be able to delete nodes.
+- The name of nodes should be able to be seen on the node like "Chicago" written just above a node.
 ## Connecting Nodes
 - Users should be able to connect two existing nodes.
 - While connecting nodes, users must define the relationship (e.g., "Emily was born in Chicago").
