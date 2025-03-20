@@ -1,2 +1,4 @@
 # Attribute Only Class Diagram
-![Ekran görüntüsü 2025-03-20 211306](https://github.com/user-attachments/assets/f346857b-593b-4915-ae3f-0c2d6158ef54)
+![Ekran görüntüsü 2025-03-20 222445](https://github.com/user-attachments/assets/87cc25ca-84d1-4ecb-a70b-6ecf6546e0f1)
+
+
