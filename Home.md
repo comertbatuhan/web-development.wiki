@@ -17,3 +17,6 @@ This repository is created for SWE573 Project! \
 
 ### Story Boards
 * [Mockups](mockups)
+
+### Class Diagram
+* [Class Diagrams](class_diagram)
