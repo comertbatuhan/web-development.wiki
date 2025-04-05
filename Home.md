@@ -12,6 +12,9 @@ This repository is created for SWE573 Project! \
 ### Requirements
 * [Requirements_Specification](Requirements_Specification)
 
+### Comprehensive Use Case
+* [[use_case|Comprehensive Use Case]]
+
 ### Sequence Diagram of Comprehensive Use Case Scenario
 * [Sequence_Diagram](Sequence_Diagram)
 
